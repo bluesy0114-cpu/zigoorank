@@ -1,12 +1,14 @@
 {
   "updated": "2026-12-12",
-  "note": "partner_url 이 비어 있으면 index.html 의 쿠팡 검색 링크가 그대로 쓰입니다. 쿠팡 파트너스에서 간편링크(link.coupang.com/a/...)를 받으면 해당 항목의 partner_url 에 넣고 저장소의 links.js 도 같은 값으로 바꾸면 페이지에 바로 반영됩니다. featured=true 인 3종은 페이지 맨 위 추천 블록에 실제 상품 카드로 노출됩니다.",
+  "search_sections_visible": false,
+  "note": "partner_url 이 있으면 간편링크(link.coupang.com/a/...) 상품, 없으면 쿠팡 검색 링크입니다. featured=true 인 3종만 페이지에 실제 상품 카드로 노출되고, search_sections_visible=false 이면 나머지 13종은 화면에 나오지 않습니다(build.py 의 SHOW_SEARCH_SECTIONS 를 True 로 바꾸면 다시 켜집니다).",
   "items": [
     {
       "id": "winter-carbon-mat",
       "section": "winter",
       "rank": 1,
       "name": "탄소매트 · 전기요",
+      "visible": true,
       "links": [
         {
           "key": "winter-carbon-mat",
@@ -23,6 +25,7 @@
       "section": "winter",
       "rank": 2,
       "name": "가열식 가습기",
+      "visible": true,
       "links": [
         {
           "key": "winter-humidifier",
@@ -39,6 +42,7 @@
       "section": "winter",
       "rank": 3,
       "name": "충전식 손난로 · 발열조끼",
+      "visible": false,
       "links": [
         {
           "key": "winter-warmer-1",
@@ -63,6 +67,7 @@
       "section": "winter",
       "rank": 4,
       "name": "목 · 어깨 찜질팩",
+      "visible": false,
       "links": [
         {
           "key": "winter-pad",
@@ -79,6 +84,7 @@
       "section": "winter",
       "rank": 5,
       "name": "문풍지 · 단열 뽁뽁이",
+      "visible": false,
       "links": [
         {
           "key": "winter-window-1",
@@ -103,6 +109,7 @@
       "section": "kitchen",
       "rank": 1,
       "name": "무선 물걸레 청소기",
+      "visible": true,
       "links": [
         {
           "key": "kitchen-mop",
@@ -119,6 +126,7 @@
       "section": "kitchen",
       "rank": 2,
       "name": "진공 쌀통",
+      "visible": false,
       "links": [
         {
           "key": "kitchen-rice-bin",
@@ -135,6 +143,7 @@
       "section": "kitchen",
       "rank": 3,
       "name": "에어프라이어 종이호일",
+      "visible": false,
       "links": [
         {
           "key": "kitchen-foil",
@@ -151,6 +160,7 @@
       "section": "kitchen",
       "rank": 4,
       "name": "온도조절 전기주전자",
+      "visible": false,
       "links": [
         {
           "key": "kitchen-kettle",
@@ -167,6 +177,7 @@
       "section": "kitchen",
       "rank": 5,
       "name": "음식물 처리기",
+      "visible": false,
       "links": [
         {
           "key": "kitchen-food-waste",
@@ -183,6 +194,7 @@
       "section": "gift",
       "rank": 2,
       "name": "온수매트",
+      "visible": false,
       "links": [
         {
           "key": "gift-hot-water-mat",
@@ -199,6 +211,7 @@
       "section": "gift",
       "rank": 3,
       "name": "안마기",
+      "visible": false,
       "links": [
         {
           "key": "gift-massager",
@@ -215,6 +228,7 @@
       "section": "gift",
       "rank": 4,
       "name": "족욕기",
+      "visible": false,
       "links": [
         {
           "key": "gift-foot-bath",
@@ -231,6 +245,7 @@
       "section": "gift",
       "rank": 5,
       "name": "발열조끼",
+      "visible": false,
       "links": [
         {
           "key": "gift-heated-vest",
