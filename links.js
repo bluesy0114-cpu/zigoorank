@@ -10,15 +10,15 @@
  */
 window.JIGU_PARTNER_LINKS = {
   /* 겨울 방한 꿀템 */
-  "winter-carbon-mat": "",
-  "winter-humidifier": "",
+  "winter-carbon-mat": "https://link.coupang.com/a/jpyslIum6K",
+  "winter-humidifier": "https://link.coupang.com/a/jpyzB4wd64",
   "winter-warmer-1": "",
   "winter-warmer-2": "",
   "winter-pad": "",
   "winter-window-1": "",
   "winter-window-2": "",
   /* 주방 · 살림 꿀템 */
-  "kitchen-mop": "",
+  "kitchen-mop": "https://link.coupang.com/a/jpyCylUQmW",
   "kitchen-rice-bin": "",
   "kitchen-foil": "",
   "kitchen-kettle": "",

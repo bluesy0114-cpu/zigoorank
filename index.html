@@ -65,6 +65,15 @@ section.block{margin-top:34px}
 }
 .card h3{margin:0; font-size:1.18rem; line-height:1.35; font-weight:800; letter-spacing:-.02em; padding-top:.5rem}
 .card .why{margin:12px 0 16px; font-size:.95rem; line-height:1.55; color:var(--ink2)}
+.card.pick{border-color:var(--accent); box-shadow:0 4px 0 rgba(184,51,0,.12)}
+.card.pick h3{display:flex; flex-wrap:wrap; align-items:center; gap:8px; padding-top:0}
+.pill{
+  display:inline-block; padding:4px 10px; border-radius:999px; background:var(--accent); color:#fff;
+  font-size:.7rem; font-weight:800; letter-spacing:.02em; line-height:1.2;
+}
+.card.pick .spec{margin:10px 0 0; font-size:.82rem; line-height:1.5; color:#5b636b}
+.after-lead{margin:-10px 0 16px; font-size:.84rem; line-height:1.55; color:var(--ink2)}
+.after-lead a{color:var(--accent-dark); font-weight:700; text-underline-offset:2px}
 .cta-row{display:flex; flex-wrap:wrap; gap:10px}
 .cta{
   flex:1 1 100%; display:flex; align-items:center; justify-content:center; gap:8px;
@@ -106,25 +115,41 @@ footer p{margin:14px 0 0; font-size:.8rem; line-height:1.6; color:#5b636b; text-
     <p>이 페이지의 일부 링크는 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.</p>
     <p class="small">제품 가격과 재고는 쿠팡에서 실시간으로 달라질 수 있습니다. 구매와 결제는 쿠팡에서 직접 하시면 됩니다.</p>
   </section>
-  <nav class="jump" aria-label="목차"><a href="#winter"><span aria-hidden="true">🧣</span>겨울 방한 꿀템</a><a href="#kitchen"><span aria-hidden="true">🍳</span>주방 · 살림 꿀템</a><a href="#gift"><span aria-hidden="true">🎁</span>부모님 효도 선물</a></nav>
+  <nav class="jump" aria-label="목차"><a href="#pick"><span aria-hidden="true">🎯</span>추천 3</a><a href="#winter"><span aria-hidden="true">🧣</span>겨울 방한 꿀템</a><a href="#kitchen"><span aria-hidden="true">🍳</span>주방 · 살림 꿀템</a><a href="#gift"><span aria-hidden="true">🎁</span>부모님 효도 선물</a></nav>
   <div class="blocks">
+  <section class="block" id="pick">
+  <div class="block-head"><span class="emoji" aria-hidden="true">🎯</span><h2>추천 3</h2></div>
+  <p class="lead">영상 1·2위 제품과 주방 1위를 바로 볼 수 있게 모았어요</p>
+  <article class="card pick" id="pick-winter-carbon-mat">
+  <h3><span class="pill">추천</span>HanilMedical 탄소열선 고급 전기요 HL-D205(25)</h3>
+  <p class="spec">영상 1위 · 북극곰 · M (100×180cm)</p>
+  <p class="why">전자파 걱정을 줄이고 밤새 포근하게</p>
+  <div class="cta-row">
+    <a class="cta" href="https://link.coupang.com/a/jpyslIum6K" data-link-id="winter-carbon-mat" rel="sponsored nofollow noopener" target="_blank" aria-label="HanilMedical 탄소열선 고급 전기요 HL-D205(25) 쿠팡에서 보기">쿠팡에서 보기<span class="arrow" aria-hidden="true">›</span></a>
+  </div>
+</article>
+  <article class="card pick" id="pick-winter-humidifier">
+  <h3><span class="pill">추천</span>신일 가열식 가습기</h3>
+  <p class="spec">영상 2위 · 백색</p>
+  <p class="why">따뜻한 김이 나와 목이 칼칼하지 않아요</p>
+  <div class="cta-row">
+    <a class="cta" href="https://link.coupang.com/a/jpyzB4wd64" data-link-id="winter-humidifier" rel="sponsored nofollow noopener" target="_blank" aria-label="신일 가열식 가습기 쿠팡에서 보기">쿠팡에서 보기<span class="arrow" aria-hidden="true">›</span></a>
+  </div>
+</article>
+  <article class="card pick" id="pick-kitchen-mop">
+  <h3><span class="pill">추천</span>대웅 듀얼 무선 물걸레청소기 CZ-WM031L</h3>
+  <p class="spec">주방 1위 · 화이트 · 극세사패드 4장 포함</p>
+  <p class="why">허리 숙이지 않고 서서 청소</p>
+  <div class="cta-row">
+    <a class="cta" href="https://link.coupang.com/a/jpyCylUQmW" data-link-id="kitchen-mop" rel="sponsored nofollow noopener" target="_blank" aria-label="대웅 듀얼 무선 물걸레청소기 CZ-WM031L 쿠팡에서 보기">쿠팡에서 보기<span class="arrow" aria-hidden="true">›</span></a>
+  </div>
+</article>
+  <p class="tip">가격과 재고는 쿠팡에서 실시간으로 바뀝니다. 아래 목록의 나머지 제품은 쿠팡 상품 검색으로 연결됩니다.</p>
+</section>
   <section class="block" id="winter">
   <div class="block-head"><span class="emoji" aria-hidden="true">🧣</span><h2>겨울 방한 꿀템</h2></div>
   <p class="lead">한파 오기 전에 챙기면 좋은 순서</p>
-  <article class="card">
-  <div class="top"><div class="rank" aria-hidden="true">1</div><h3><span class="sr-only">1위 </span>탄소매트 · 전기요</h3></div>
-  <p class="why">전자파 걱정을 줄이고 밤새 포근하게</p>
-  <div class="cta-row">
-    <a class="cta" href="https://www.coupang.com/np/search?q=%ED%83%84%EC%86%8C%EB%A7%A4%ED%8A%B8&channel=user" data-link-id="winter-carbon-mat" data-q="탄소매트" rel="sponsored nofollow noopener" target="_blank" aria-label="탄소매트 · 전기요 쿠팡에서 찾아보기">쿠팡에서 찾아보기<span class="arrow" aria-hidden="true">›</span></a>
-  </div>
-</article>
-  <article class="card">
-  <div class="top"><div class="rank" aria-hidden="true">2</div><h3><span class="sr-only">2위 </span>가열식 가습기</h3></div>
-  <p class="why">따뜻한 김이 나와 목이 칼칼하지 않아요</p>
-  <div class="cta-row">
-    <a class="cta" href="https://www.coupang.com/np/search?q=%EA%B0%80%EC%97%B4%EC%8B%9D%20%EA%B0%80%EC%8A%B5%EA%B8%B0&channel=user" data-link-id="winter-humidifier" data-q="가열식 가습기" rel="sponsored nofollow noopener" target="_blank" aria-label="가열식 가습기 쿠팡에서 찾아보기">쿠팡에서 찾아보기<span class="arrow" aria-hidden="true">›</span></a>
-  </div>
-</article>
+  <p class="after-lead">1·2위 제품(탄소 전기요·가열식 가습기)은 위 <a href="#pick">추천 3</a>에서 바로 볼 수 있어요.</p>
   <article class="card">
   <div class="top"><div class="rank" aria-hidden="true">3</div><h3><span class="sr-only">3위 </span>충전식 손난로 · 발열조끼</h3></div>
   <p class="why">새벽 산책, 마트 갈 때 체온 유지</p>
@@ -152,13 +177,7 @@ footer p{margin:14px 0 0; font-size:.8rem; line-height:1.6; color:#5b636b; text-
   <section class="block" id="kitchen">
   <div class="block-head"><span class="emoji" aria-hidden="true">🍳</span><h2>주방 · 살림 꿀템</h2></div>
   <p class="lead">한 번 쓰면 못 끊는다는 살림 도구</p>
-  <article class="card">
-  <div class="top"><div class="rank" aria-hidden="true">1</div><h3><span class="sr-only">1위 </span>무선 물걸레 청소기</h3></div>
-  <p class="why">허리 숙이지 않고 서서 청소</p>
-  <div class="cta-row">
-    <a class="cta" href="https://www.coupang.com/np/search?q=%EB%AC%B4%EC%84%A0%20%EB%AC%BC%EA%B1%B8%EB%A0%88%20%EC%B2%AD%EC%86%8C%EA%B8%B0&channel=user" data-link-id="kitchen-mop" data-q="무선 물걸레 청소기" rel="sponsored nofollow noopener" target="_blank" aria-label="무선 물걸레 청소기 쿠팡에서 찾아보기">쿠팡에서 찾아보기<span class="arrow" aria-hidden="true">›</span></a>
-  </div>
-</article>
+  <p class="after-lead">1위 제품(무선 물걸레청소기)은 위 <a href="#pick">추천 3</a>에서 바로 볼 수 있어요.</p>
   <article class="card">
   <div class="top"><div class="rank" aria-hidden="true">2</div><h3><span class="sr-only">2위 </span>진공 쌀통</h3></div>
   <p class="why">습기와 쌀벌레 걱정 없이 밥맛 유지</p>
