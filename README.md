@@ -12,7 +12,7 @@ GitHub Pages로 0원에 서비스됩니다.
 | --- | --- |
 | `index.html` | 화면 전체 (스타일 포함, 자바스크립트 없이도 동작) |
 | `links.js` | **쿠팡 파트너스 간편링크 교체용.** 여기 값만 바꾸면 모든 버튼이 바뀝니다 |
-| `data/links.json` | 상품 목록과 링크 현황(참고용) |
+| `links.json` | 상품 목록과 링크 현황(참고용) |
 
 ## 쿠팡 파트너스 간편링크 넣는 법
 
@@ -23,7 +23,7 @@ GitHub Pages로 0원에 서비스됩니다.
 "winter-carbon-mat": "https://link.coupang.com/a/abcdEF",
 ```
 
-3. `data/links.json` 의 같은 `key` 항목 `partner_url` 도 같이 채워 둔다(기록용).
+3. `links.json` 의 같은 `key` 항목 `partner_url` 도 같이 채워 둔다(기록용).
 4. commit & push 하면 1분 안에 페이지에 반영된다.
 
 현재 상태: 탄소 전기요·신일 가열식 가습기·대웅 무선 물걸레청소기 3종에 간편링크 연결 완료
