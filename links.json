@@ -40,14 +40,14 @@
       "links": [
         {
           "key": "winter-warmer-1",
-          "label": "손난로 보기",
+          "label": "손난로",
           "query": "충전식 손난로",
           "search_url": "https://www.coupang.com/np/search?q=%EC%B6%A9%EC%A0%84%EC%8B%9D%20%EC%86%90%EB%82%9C%EB%A1%9C",
           "partner_url": ""
         },
         {
           "key": "winter-warmer-2",
-          "label": "발열조끼 보기",
+          "label": "발열조끼",
           "query": "발열조끼",
           "search_url": "https://www.coupang.com/np/search?q=%EB%B0%9C%EC%97%B4%EC%A1%B0%EB%81%BC",
           "partner_url": ""
@@ -77,14 +77,14 @@
       "links": [
         {
           "key": "winter-window-1",
-          "label": "문풍지 보기",
+          "label": "문풍지",
           "query": "문풍지",
           "search_url": "https://www.coupang.com/np/search?q=%EB%AC%B8%ED%92%8D%EC%A7%80",
           "partner_url": ""
         },
         {
           "key": "winter-window-2",
-          "label": "뽁뽁이 보기",
+          "label": "뽁뽁이",
           "query": "단열 뽁뽁이",
           "search_url": "https://www.coupang.com/np/search?q=%EB%8B%A8%EC%97%B4%20%EB%BD%81%EB%BD%81%EC%9D%B4",
           "partner_url": ""
