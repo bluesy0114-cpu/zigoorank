@@ -66,12 +66,14 @@ section.block{margin-top:34px}
 .card h3{margin:0; font-size:1.18rem; line-height:1.35; font-weight:800; letter-spacing:-.02em; padding-top:.5rem}
 .card .why{margin:12px 0 16px; font-size:.95rem; line-height:1.55; color:var(--ink2)}
 .card.pick{border-color:var(--accent); box-shadow:0 4px 0 rgba(184,51,0,.12)}
-.card.pick h3{display:flex; flex-wrap:wrap; align-items:center; gap:8px; padding-top:0}
+.card.pick h3{display:block; padding-top:0; margin:0}
+.picktag{margin:0 0 10px}
+.picktag .pill{display:inline-block}
 .pill{
   display:inline-block; padding:4px 10px; border-radius:999px; background:var(--accent); color:#fff;
   font-size:.7rem; font-weight:800; letter-spacing:.02em; line-height:1.2;
 }
-.card.pick .spec{margin:10px 0 0; font-size:.82rem; line-height:1.5; color:#5b636b}
+.card.pick .spec{margin:10px 0 0; font-size:.86rem; line-height:1.55; color:#4a5158}
 .after-lead{margin:-10px 0 16px; font-size:.84rem; line-height:1.55; color:var(--ink2)}
 .after-lead a{color:var(--accent-dark); font-weight:700; text-underline-offset:2px}
 .cta-row{display:flex; flex-wrap:wrap; gap:10px}
@@ -121,15 +123,17 @@ footer p{margin:14px 0 0; font-size:.8rem; line-height:1.6; color:#5b636b; text-
   <div class="block-head"><span class="emoji" aria-hidden="true">🎯</span><h2>추천 3</h2></div>
   <p class="lead">영상 1·2위 제품과 주방 1위를 바로 볼 수 있게 모았어요</p>
   <article class="card pick" id="pick-winter-carbon-mat">
-  <h3><span class="pill">추천</span>HanilMedical 탄소열선 고급 전기요 HL-D205(25)</h3>
-  <p class="spec">영상 1위 · 북극곰 · M (100×180cm)</p>
+  <p class="picktag"><span class="pill">추천</span></p>
+  <h3>HanilMedical 탄소열선 고급 전기요</h3>
+  <p class="spec">영상 1위 · HL-D205(25) · 북극곰 M(100×180cm)</p>
   <p class="why">전자파 걱정을 줄이고 밤새 포근하게</p>
   <div class="cta-row">
-    <a class="cta" href="https://link.coupang.com/a/jpyslIum6K" data-link-id="winter-carbon-mat" rel="sponsored nofollow noopener" target="_blank" aria-label="HanilMedical 탄소열선 고급 전기요 HL-D205(25) 쿠팡에서 보기">쿠팡에서 보기<span class="arrow" aria-hidden="true">›</span></a>
+    <a class="cta" href="https://link.coupang.com/a/jpyslIum6K" data-link-id="winter-carbon-mat" rel="sponsored nofollow noopener" target="_blank" aria-label="HanilMedical 탄소열선 고급 전기요 쿠팡에서 보기">쿠팡에서 보기<span class="arrow" aria-hidden="true">›</span></a>
   </div>
 </article>
   <article class="card pick" id="pick-winter-humidifier">
-  <h3><span class="pill">추천</span>신일 가열식 가습기</h3>
+  <p class="picktag"><span class="pill">추천</span></p>
+  <h3>신일 가열식 가습기</h3>
   <p class="spec">영상 2위 · 백색</p>
   <p class="why">따뜻한 김이 나와 목이 칼칼하지 않아요</p>
   <div class="cta-row">
@@ -137,11 +141,12 @@ footer p{margin:14px 0 0; font-size:.8rem; line-height:1.6; color:#5b636b; text-
   </div>
 </article>
   <article class="card pick" id="pick-kitchen-mop">
-  <h3><span class="pill">추천</span>대웅 듀얼 무선 물걸레청소기 CZ-WM031L</h3>
-  <p class="spec">주방 1위 · 화이트 · 극세사패드 4장 포함</p>
+  <p class="picktag"><span class="pill">추천</span></p>
+  <h3>대웅 듀얼 무선 물걸레청소기</h3>
+  <p class="spec">주방 1위 · CZ-WM031L · 화이트 · 극세사패드 4장 포함</p>
   <p class="why">허리 숙이지 않고 서서 청소</p>
   <div class="cta-row">
-    <a class="cta" href="https://link.coupang.com/a/jpyCylUQmW" data-link-id="kitchen-mop" rel="sponsored nofollow noopener" target="_blank" aria-label="대웅 듀얼 무선 물걸레청소기 CZ-WM031L 쿠팡에서 보기">쿠팡에서 보기<span class="arrow" aria-hidden="true">›</span></a>
+    <a class="cta" href="https://link.coupang.com/a/jpyCylUQmW" data-link-id="kitchen-mop" rel="sponsored nofollow noopener" target="_blank" aria-label="대웅 듀얼 무선 물걸레청소기 쿠팡에서 보기">쿠팡에서 보기<span class="arrow" aria-hidden="true">›</span></a>
   </div>
 </article>
   <p class="tip">가격과 재고는 쿠팡에서 실시간으로 바뀝니다. 아래 목록의 나머지 제품은 쿠팡 상품 검색으로 연결됩니다.</p>
@@ -149,7 +154,7 @@ footer p{margin:14px 0 0; font-size:.8rem; line-height:1.6; color:#5b636b; text-
   <section class="block" id="winter">
   <div class="block-head"><span class="emoji" aria-hidden="true">🧣</span><h2>겨울 방한 꿀템</h2></div>
   <p class="lead">한파 오기 전에 챙기면 좋은 순서</p>
-  <p class="after-lead">1·2위 제품(탄소 전기요·가열식 가습기)은 위 <a href="#pick">추천 3</a>에서 바로 볼 수 있어요.</p>
+  <p class="after-lead">1·2위 제품(탄소 전기요·가열식 가습기)은 위 <a href="#pick">추천</a>에서 바로 볼 수 있어요.</p>
   <article class="card">
   <div class="top"><div class="rank" aria-hidden="true">3</div><h3><span class="sr-only">3위 </span>충전식 손난로 · 발열조끼</h3></div>
   <p class="why">새벽 산책, 마트 갈 때 체온 유지</p>
@@ -177,7 +182,7 @@ footer p{margin:14px 0 0; font-size:.8rem; line-height:1.6; color:#5b636b; text-
   <section class="block" id="kitchen">
   <div class="block-head"><span class="emoji" aria-hidden="true">🍳</span><h2>주방 · 살림 꿀템</h2></div>
   <p class="lead">한 번 쓰면 못 끊는다는 살림 도구</p>
-  <p class="after-lead">1위 제품(무선 물걸레청소기)은 위 <a href="#pick">추천 3</a>에서 바로 볼 수 있어요.</p>
+  <p class="after-lead">1위 제품(무선 물걸레청소기)은 위 <a href="#pick">추천</a>에서 바로 볼 수 있어요.</p>
   <article class="card">
   <div class="top"><div class="rank" aria-hidden="true">2</div><h3><span class="sr-only">2위 </span>진공 쌀통</h3></div>
   <p class="why">습기와 쌀벌레 걱정 없이 밥맛 유지</p>
