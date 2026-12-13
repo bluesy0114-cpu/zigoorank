@@ -1,33 +1,22 @@
 /* 지구랭킹쑈 링크 페이지 · 쿠팡 파트너스 링크 교체 파일
  *
- * 쿠팡 파트너스(AF5135610)에서 상품 간편링크(link.coupang.com/a/XXXXXX)를 받으면
- * 아래 따옴표 안에 그 주소를 넣기만 하면 됩니다. index.html 은 고칠 필요 없습니다.
- *
- *   "winter-carbon-mat": "https://link.coupang.com/a/abcdEF",
- *
- * 값이 비어 있으면 페이지에 걸려 있는 쿠팡 검색 링크가 그대로 쓰입니다.
- * (검색 링크는 수수료가 붙지 않습니다. 간편링크를 넣어야 수익이 잡힙니다.)
+ * 쿠팡 파트너스(AF5135610) 상품 간편링크(link.coupang.com/a/XXXXXX) 주소입니다.
+ * 값을 바꾸면 index.html 은 고치지 않아도 페이지 버튼이 그 주소로 바뀝니다.
+ * 이 파일은 work/zigoorank_site/build.py 가 만듭니다(직접 고쳐도 되지만 다음 빌드에서 덮어써집니다).
  */
 window.JIGU_PARTNER_LINKS = {
-  /* 겨울 방한 꿀템 */
+  /* 추천 3 */
   "winter-carbon-mat": "https://link.coupang.com/a/jpyslIum6K",
   "winter-humidifier": "https://link.coupang.com/a/jpyzB4wd64",
-  "winter-warmer-1": "",
-  "winter-warmer-2": "",
-  "winter-pad": "",
-  "winter-window-1": "",
-  "winter-window-2": "",
-  /* 주방 · 살림 꿀템 */
   "kitchen-mop": "https://link.coupang.com/a/jpyCylUQmW",
-  "kitchen-rice-bin": "",
-  "kitchen-foil": "",
-  "kitchen-kettle": "",
-  "kitchen-food-waste": "",
-  /* 부모님 효도 선물 */
-  "gift-hot-water-mat": "",
-  "gift-massager": "",
-  "gift-foot-bath": "",
-  "gift-heated-vest": ""
+  /* 5만 원 이하 생활 꿀템 7 */
+  "winter-window-1": "https://link.coupang.com/a/jrqKb7B4EK",
+  "winter-window-2": "https://link.coupang.com/a/jrqQ5Qg6z6",
+  "winter-pad": "https://link.coupang.com/a/jrqVCfLrUW",
+  "kitchen-kettle": "https://link.coupang.com/a/jrq86va2vc",
+  "kitchen-foil": "https://link.coupang.com/a/jrrmKMvK4O",
+  "winter-warmer-1": "https://link.coupang.com/a/jrq1CmmoJU",
+  "winter-earmuffs": "https://link.coupang.com/a/jrrhHLZrCC"
 };
 
 (function () {

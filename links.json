@@ -1,7 +1,129 @@
 {
-  "updated": "2026-12-12",
+  "updated": "2026-12-13",
   "search_sections_visible": false,
-  "note": "partner_url 이 있으면 간편링크(link.coupang.com/a/...) 상품, 없으면 쿠팡 검색 링크입니다. featured=true 인 3종만 페이지에 실제 상품 카드로 노출되고, search_sections_visible=false 이면 나머지 13종은 화면에 나오지 않습니다(build.py 의 SHOW_SEARCH_SECTIONS 를 True 로 바꾸면 다시 켜집니다).",
+  "note": "products = 페이지에 실제 상품 카드로 노출 중인 쿠팡 파트너스 상품(전부 visible·featured). items = SECTIONS 원본 데이터(화면에 안 나오는 검색 링크 포함, 다시 켜기용). partner_url 이 있으면 간편링크(link.coupang.com/a/...) 상품입니다.",
+  "products": [
+    {
+      "key": "winter-carbon-mat",
+      "group": "pick",
+      "group_title": "추천 3",
+      "section": "winter",
+      "name": "HanilMedical 탄소열선 고급 전기요",
+      "spec": "영상 1위 · HL-D205(25) · 북극곰 M(100×180cm)",
+      "why": "전자파 걱정을 줄이고 밤새 포근하게",
+      "partner_url": "https://link.coupang.com/a/jpyslIum6K",
+      "visible": true,
+      "featured": true
+    },
+    {
+      "key": "winter-humidifier",
+      "group": "pick",
+      "group_title": "추천 3",
+      "section": "winter",
+      "name": "신일 가열식 가습기",
+      "spec": "영상 2위 · 백색",
+      "why": "따뜻한 김이 나와 목이 칼칼하지 않아요",
+      "partner_url": "https://link.coupang.com/a/jpyzB4wd64",
+      "visible": true,
+      "featured": true
+    },
+    {
+      "key": "kitchen-mop",
+      "group": "pick",
+      "group_title": "추천 3",
+      "section": "kitchen",
+      "name": "대웅 듀얼 무선 물걸레청소기",
+      "spec": "주방 1위 · CZ-WM031L · 화이트 · 극세사패드 4장 포함",
+      "why": "허리 숙이지 않고 서서 청소",
+      "partner_url": "https://link.coupang.com/a/jpyCylUQmW",
+      "visible": true,
+      "featured": true
+    },
+    {
+      "key": "winter-window-1",
+      "group": "value",
+      "group_title": "5만 원 이하 생활 꿀템 7",
+      "section": "winter",
+      "name": "Perfectforyou 올라운드 창문 샷시 틈막이 문풍지",
+      "spec": "3m · 1개 · 창문 샷시 틈막이",
+      "why": "제일 싼데 체감은 제일 커요",
+      "partner_url": "https://link.coupang.com/a/jrqKb7B4EK",
+      "visible": true,
+      "featured": true
+    },
+    {
+      "key": "winter-window-2",
+      "group": "value",
+      "group_title": "5만 원 이하 생활 꿀템 7",
+      "section": "winter",
+      "name": "코멧 국내생산 뽁뽁이 에어캡",
+      "spec": "50cm × 50m · 국내생산",
+      "why": "창 전체를 한 번에 막아요",
+      "partner_url": "https://link.coupang.com/a/jrqQ5Qg6z6",
+      "visible": true,
+      "featured": true
+    },
+    {
+      "key": "winter-pad",
+      "group": "value",
+      "group_title": "5만 원 이하 생활 꿀템 7",
+      "section": "winter",
+      "name": "Hanil 온열 찜질기 HP-3560B",
+      "spec": "레귤러 60×35cm · 온열식",
+      "why": "전원만 꽂으면 1분 만에 따뜻해져요",
+      "partner_url": "https://link.coupang.com/a/jrqVCfLrUW",
+      "visible": true,
+      "featured": true
+    },
+    {
+      "key": "kitchen-kettle",
+      "group": "value",
+      "group_title": "5만 원 이하 생활 꿀템 7",
+      "section": "kitchen",
+      "name": "키친플라워 스테인리스 전기주전자 1.8L",
+      "spec": "1.8L · 스테인리스 304 · KEK-TP1801S",
+      "why": "물이 빨리 끓어 아침 준비가 짧아져요",
+      "partner_url": "https://link.coupang.com/a/jrq86va2vc",
+      "visible": true,
+      "featured": true
+    },
+    {
+      "key": "kitchen-foil",
+      "group": "value",
+      "group_title": "5만 원 이하 생활 꿀템 7",
+      "section": "kitchen",
+      "name": "코멧 키친 잘라쓰는 종이호일",
+      "spec": "잘라쓰는 종이호일 · 에어프라이어용",
+      "why": "굽고 나서 바스켓 안 닦을 일이 없어요",
+      "partner_url": "https://link.coupang.com/a/jrrmKMvK4O",
+      "visible": true,
+      "featured": true
+    },
+    {
+      "key": "winter-warmer-1",
+      "group": "value",
+      "group_title": "5만 원 이하 생활 꿀템 7",
+      "section": "winter",
+      "name": "누아트 충전식 휴대용 손난로",
+      "spec": "6000mAh · 양면발열 · 충전식",
+      "why": "새벽 산책, 마트 갈 때 주머니에 쏙",
+      "partner_url": "https://link.coupang.com/a/jrq1CmmoJU",
+      "visible": true,
+      "featured": true
+    },
+    {
+      "key": "winter-earmuffs",
+      "group": "value",
+      "group_title": "5만 원 이하 생활 꿀템 7",
+      "section": "winter",
+      "name": "네파 Safety 듀오 방한 귀마개",
+      "spec": "블랙·그레이 2개 세트 · 방한",
+      "why": "귀가 시린 날 쓰기만 하면 돼요",
+      "partner_url": "https://link.coupang.com/a/jrrhHLZrCC",
+      "visible": true,
+      "featured": true
+    }
+  ],
   "items": [
     {
       "id": "winter-carbon-mat",
@@ -42,15 +164,15 @@
       "section": "winter",
       "rank": 3,
       "name": "충전식 손난로 · 발열조끼",
-      "visible": false,
+      "visible": true,
       "links": [
         {
           "key": "winter-warmer-1",
           "label": "손난로",
           "query": "충전식 손난로",
           "search_url": "https://www.coupang.com/np/search?q=%EC%B6%A9%EC%A0%84%EC%8B%9D%20%EC%86%90%EB%82%9C%EB%A1%9C&channel=user",
-          "partner_url": "",
-          "featured": false
+          "partner_url": "https://link.coupang.com/a/jrq1CmmoJU",
+          "featured": true
         },
         {
           "key": "winter-warmer-2",
@@ -67,15 +189,15 @@
       "section": "winter",
       "rank": 4,
       "name": "목 · 어깨 찜질팩",
-      "visible": false,
+      "visible": true,
       "links": [
         {
           "key": "winter-pad",
           "label": "쿠팡에서 찾아보기",
           "query": "목 어깨 찜질팩",
           "search_url": "https://www.coupang.com/np/search?q=%EB%AA%A9%20%EC%96%B4%EA%B9%A8%20%EC%B0%9C%EC%A7%88%ED%8C%A9&channel=user",
-          "partner_url": "",
-          "featured": false
+          "partner_url": "https://link.coupang.com/a/jrqVCfLrUW",
+          "featured": true
         }
       ]
     },
@@ -84,23 +206,40 @@
       "section": "winter",
       "rank": 5,
       "name": "문풍지 · 단열 뽁뽁이",
-      "visible": false,
+      "visible": true,
       "links": [
         {
           "key": "winter-window-1",
           "label": "문풍지",
           "query": "문풍지",
           "search_url": "https://www.coupang.com/np/search?q=%EB%AC%B8%ED%92%8D%EC%A7%80&channel=user",
-          "partner_url": "",
-          "featured": false
+          "partner_url": "https://link.coupang.com/a/jrqKb7B4EK",
+          "featured": true
         },
         {
           "key": "winter-window-2",
           "label": "뽁뽁이",
           "query": "단열 뽁뽁이",
           "search_url": "https://www.coupang.com/np/search?q=%EB%8B%A8%EC%97%B4%20%EB%BD%81%EB%BD%81%EC%9D%B4&channel=user",
-          "partner_url": "",
-          "featured": false
+          "partner_url": "https://link.coupang.com/a/jrqQ5Qg6z6",
+          "featured": true
+        }
+      ]
+    },
+    {
+      "id": "winter-earmuffs",
+      "section": "winter",
+      "rank": 6,
+      "name": "방한 귀마개",
+      "visible": true,
+      "links": [
+        {
+          "key": "winter-earmuffs",
+          "label": "쿠팡에서 찾아보기",
+          "query": "방한 귀마개",
+          "search_url": "https://www.coupang.com/np/search?q=%EB%B0%A9%ED%95%9C%20%EA%B7%80%EB%A7%88%EA%B0%9C&channel=user",
+          "partner_url": "https://link.coupang.com/a/jrrhHLZrCC",
+          "featured": true
         }
       ]
     },
@@ -143,15 +282,15 @@
       "section": "kitchen",
       "rank": 3,
       "name": "에어프라이어 종이호일",
-      "visible": false,
+      "visible": true,
       "links": [
         {
           "key": "kitchen-foil",
           "label": "쿠팡에서 찾아보기",
           "query": "에어프라이어 종이호일",
           "search_url": "https://www.coupang.com/np/search?q=%EC%97%90%EC%96%B4%ED%94%84%EB%9D%BC%EC%9D%B4%EC%96%B4%20%EC%A2%85%EC%9D%B4%ED%98%B8%EC%9D%BC&channel=user",
-          "partner_url": "",
-          "featured": false
+          "partner_url": "https://link.coupang.com/a/jrrmKMvK4O",
+          "featured": true
         }
       ]
     },
@@ -160,15 +299,15 @@
       "section": "kitchen",
       "rank": 4,
       "name": "온도조절 전기주전자",
-      "visible": false,
+      "visible": true,
       "links": [
         {
           "key": "kitchen-kettle",
           "label": "쿠팡에서 찾아보기",
           "query": "온도조절 전기주전자",
           "search_url": "https://www.coupang.com/np/search?q=%EC%98%A8%EB%8F%84%EC%A1%B0%EC%A0%88%20%EC%A0%84%EA%B8%B0%EC%A3%BC%EC%A0%84%EC%9E%90&channel=user",
-          "partner_url": "",
-          "featured": false
+          "partner_url": "https://link.coupang.com/a/jrq86va2vc",
+          "featured": true
         }
       ]
     },

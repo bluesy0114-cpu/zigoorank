@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>지구랭킹쑈 오늘의 꿀템 모음</title>
-<meta name="description" content="지구랭킹쑈 영상에서 소개한 겨울 방한 꿀템과 주방 살림 꿀템을 한곳에 모았습니다.">
+<meta name="description" content="지구랭킹쑈 영상에서 소개한 겨울 방한 꿀템과 5만 원 이하 생활 꿀템을 한곳에 모았습니다.">
 <meta name="theme-color" content="#10263d">
 <meta property="og:title" content="지구랭킹쑈 오늘의 꿀템 모음">
 <meta property="og:description" content="영상에서 소개한 제품을 여기서 바로 찾아보세요.">
@@ -66,14 +66,16 @@ section.block{margin-top:34px}
 .card h3{margin:0; font-size:1.18rem; line-height:1.35; font-weight:800; letter-spacing:-.02em; padding-top:.5rem}
 .card .why{margin:12px 0 16px; font-size:.95rem; line-height:1.55; color:var(--ink2)}
 .card.pick{border-color:var(--accent); box-shadow:0 4px 0 rgba(184,51,0,.12)}
-.card.pick h3{display:block; padding-top:0; margin:0}
+.card.value{border-color:var(--navy); box-shadow:0 4px 0 rgba(16,38,61,.10)}
+.card.pick h3, .card.value h3{display:block; padding-top:0; margin:0}
 .picktag{margin:0 0 10px}
 .picktag .pill{display:inline-block}
 .pill{
   display:inline-block; padding:4px 10px; border-radius:999px; background:var(--accent); color:#fff;
   font-size:.7rem; font-weight:800; letter-spacing:.02em; line-height:1.2;
 }
-.card.pick .spec{margin:10px 0 0; font-size:.86rem; line-height:1.55; color:#4a5158}
+.pill.navy{background:var(--navy)}
+.card.pick .spec, .card.value .spec{margin:10px 0 0; font-size:.86rem; line-height:1.55; color:#4a5158}
 .after-lead{margin:-10px 0 16px; font-size:.84rem; line-height:1.55; color:var(--ink2)}
 .after-lead a{color:var(--accent-dark); font-weight:700; text-underline-offset:2px}
 .cta-row{display:flex; flex-wrap:wrap; gap:10px}
@@ -83,6 +85,7 @@ section.block{margin-top:34px}
   border-radius:14px; text-decoration:none; font-size:1.02rem; font-weight:800;
   letter-spacing:-.01em; box-shadow:0 2px 0 var(--accent-dark);
 }
+.card.value .cta{background:var(--navy); box-shadow:0 2px 0 #061423}
 .cta:active{transform:translateY(1px); box-shadow:none}
 .cta .arrow{font-size:1.3rem; line-height:1; opacity:.9}
 .cta-row.split .cta{flex:1 1 calc(50% - 5px); font-size:.94rem; min-height:64px; padding:10px 6px; white-space:nowrap; letter-spacing:-.04em}
@@ -117,13 +120,13 @@ footer p{margin:14px 0 0; font-size:.8rem; line-height:1.6; color:#5b636b; text-
     <p>이 페이지의 일부 링크는 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.</p>
     <p class="small">제품 가격과 재고는 쿠팡에서 실시간으로 달라질 수 있습니다. 구매와 결제는 쿠팡에서 직접 하시면 됩니다.</p>
   </section>
-  
+  <nav class="jump" aria-label="목차"><a href="#pick"><span aria-hidden="true">🎯</span>추천 3</a><a href="#value"><span aria-hidden="true">🏷️</span>5만 원 이하 7</a></nav>
   <div class="blocks">
   <section class="block" id="pick">
   <div class="block-head"><span class="emoji" aria-hidden="true">🎯</span><h2>추천 3</h2></div>
   <p class="lead">영상 1·2위 제품과 주방 1위를 바로 볼 수 있게 모았어요</p>
   <article class="card pick" id="pick-winter-carbon-mat">
-  <p class="picktag"><span class="pill">추천</span></p>
+  <p class="picktag"><span class="pill ">추천</span></p>
   <h3>HanilMedical 탄소열선 고급 전기요</h3>
   <p class="spec">영상 1위 · HL-D205(25) · 북극곰 M(100×180cm)</p>
   <p class="why">전자파 걱정을 줄이고 밤새 포근하게</p>
@@ -132,7 +135,7 @@ footer p{margin:14px 0 0; font-size:.8rem; line-height:1.6; color:#5b636b; text-
   </div>
 </article>
   <article class="card pick" id="pick-winter-humidifier">
-  <p class="picktag"><span class="pill">추천</span></p>
+  <p class="picktag"><span class="pill ">추천</span></p>
   <h3>신일 가열식 가습기</h3>
   <p class="spec">영상 2위 · 백색</p>
   <p class="why">따뜻한 김이 나와 목이 칼칼하지 않아요</p>
@@ -141,7 +144,7 @@ footer p{margin:14px 0 0; font-size:.8rem; line-height:1.6; color:#5b636b; text-
   </div>
 </article>
   <article class="card pick" id="pick-kitchen-mop">
-  <p class="picktag"><span class="pill">추천</span></p>
+  <p class="picktag"><span class="pill ">추천</span></p>
   <h3>대웅 듀얼 무선 물걸레청소기</h3>
   <p class="spec">주방 1위 · CZ-WM031L · 화이트 · 극세사패드 4장 포함</p>
   <p class="why">허리 숙이지 않고 서서 청소</p>
@@ -151,13 +154,81 @@ footer p{margin:14px 0 0; font-size:.8rem; line-height:1.6; color:#5b636b; text-
 </article>
   <p class="tip">가격과 재고는 쿠팡에서 실시간으로 바뀝니다. 버튼을 누르면 쿠팡 상품 페이지에서 오늘 가격을 바로 확인할 수 있어요.</p>
 </section>
+  <section class="block" id="value">
+  <div class="block-head"><span class="emoji" aria-hidden="true">🏷️</span><h2>5만 원 이하 생활 꿀템 7</h2></div>
+  <p class="lead">영상에서 소개한 7종, 5만 원 이하로 고른 생활 꿀템이에요</p>
+  <article class="card value" id="value-winter-window-1">
+  <p class="picktag"><span class="pill navy">5만 원 이하</span></p>
+  <h3>Perfectforyou 올라운드 창문 샷시 틈막이 문풍지</h3>
+  <p class="spec">3m · 1개 · 창문 샷시 틈막이</p>
+  <p class="why">제일 싼데 체감은 제일 커요</p>
+  <div class="cta-row">
+    <a class="cta" href="https://link.coupang.com/a/jrqKb7B4EK" data-link-id="winter-window-1" rel="sponsored nofollow noopener" target="_blank" aria-label="Perfectforyou 올라운드 창문 샷시 틈막이 문풍지 쿠팡에서 보기">쿠팡에서 보기<span class="arrow" aria-hidden="true">›</span></a>
+  </div>
+</article>
+  <article class="card value" id="value-winter-window-2">
+  <p class="picktag"><span class="pill navy">5만 원 이하</span></p>
+  <h3>코멧 국내생산 뽁뽁이 에어캡</h3>
+  <p class="spec">50cm × 50m · 국내생산</p>
+  <p class="why">창 전체를 한 번에 막아요</p>
+  <div class="cta-row">
+    <a class="cta" href="https://link.coupang.com/a/jrqQ5Qg6z6" data-link-id="winter-window-2" rel="sponsored nofollow noopener" target="_blank" aria-label="코멧 국내생산 뽁뽁이 에어캡 쿠팡에서 보기">쿠팡에서 보기<span class="arrow" aria-hidden="true">›</span></a>
+  </div>
+</article>
+  <article class="card value" id="value-winter-pad">
+  <p class="picktag"><span class="pill navy">5만 원 이하</span></p>
+  <h3>Hanil 온열 찜질기 HP-3560B</h3>
+  <p class="spec">레귤러 60×35cm · 온열식</p>
+  <p class="why">전원만 꽂으면 1분 만에 따뜻해져요</p>
+  <div class="cta-row">
+    <a class="cta" href="https://link.coupang.com/a/jrqVCfLrUW" data-link-id="winter-pad" rel="sponsored nofollow noopener" target="_blank" aria-label="Hanil 온열 찜질기 HP-3560B 쿠팡에서 보기">쿠팡에서 보기<span class="arrow" aria-hidden="true">›</span></a>
+  </div>
+</article>
+  <article class="card value" id="value-kitchen-kettle">
+  <p class="picktag"><span class="pill navy">5만 원 이하</span></p>
+  <h3>키친플라워 스테인리스 전기주전자 1.8L</h3>
+  <p class="spec">1.8L · 스테인리스 304 · KEK-TP1801S</p>
+  <p class="why">물이 빨리 끓어 아침 준비가 짧아져요</p>
+  <div class="cta-row">
+    <a class="cta" href="https://link.coupang.com/a/jrq86va2vc" data-link-id="kitchen-kettle" rel="sponsored nofollow noopener" target="_blank" aria-label="키친플라워 스테인리스 전기주전자 1.8L 쿠팡에서 보기">쿠팡에서 보기<span class="arrow" aria-hidden="true">›</span></a>
+  </div>
+</article>
+  <article class="card value" id="value-kitchen-foil">
+  <p class="picktag"><span class="pill navy">5만 원 이하</span></p>
+  <h3>코멧 키친 잘라쓰는 종이호일</h3>
+  <p class="spec">잘라쓰는 종이호일 · 에어프라이어용</p>
+  <p class="why">굽고 나서 바스켓 안 닦을 일이 없어요</p>
+  <div class="cta-row">
+    <a class="cta" href="https://link.coupang.com/a/jrrmKMvK4O" data-link-id="kitchen-foil" rel="sponsored nofollow noopener" target="_blank" aria-label="코멧 키친 잘라쓰는 종이호일 쿠팡에서 보기">쿠팡에서 보기<span class="arrow" aria-hidden="true">›</span></a>
+  </div>
+</article>
+  <article class="card value" id="value-winter-warmer-1">
+  <p class="picktag"><span class="pill navy">5만 원 이하</span></p>
+  <h3>누아트 충전식 휴대용 손난로</h3>
+  <p class="spec">6000mAh · 양면발열 · 충전식</p>
+  <p class="why">새벽 산책, 마트 갈 때 주머니에 쏙</p>
+  <div class="cta-row">
+    <a class="cta" href="https://link.coupang.com/a/jrq1CmmoJU" data-link-id="winter-warmer-1" rel="sponsored nofollow noopener" target="_blank" aria-label="누아트 충전식 휴대용 손난로 쿠팡에서 보기">쿠팡에서 보기<span class="arrow" aria-hidden="true">›</span></a>
+  </div>
+</article>
+  <article class="card value" id="value-winter-earmuffs">
+  <p class="picktag"><span class="pill navy">5만 원 이하</span></p>
+  <h3>네파 Safety 듀오 방한 귀마개</h3>
+  <p class="spec">블랙·그레이 2개 세트 · 방한</p>
+  <p class="why">귀가 시린 날 쓰기만 하면 돼요</p>
+  <div class="cta-row">
+    <a class="cta" href="https://link.coupang.com/a/jrrhHLZrCC" data-link-id="winter-earmuffs" rel="sponsored nofollow noopener" target="_blank" aria-label="네파 Safety 듀오 방한 귀마개 쿠팡에서 보기">쿠팡에서 보기<span class="arrow" aria-hidden="true">›</span></a>
+  </div>
+</article>
+  <p class="tip">가격과 재고는 쿠팡에서 실시간으로 바뀝니다. 같은 상품도 고른 옵션·수량에 따라 가격이 달라지니 버튼을 눌러 오늘 가격을 확인해 주세요.</p>
+</section>
   
   </div>
   <footer>
     <a class="channel" href="https://www.youtube.com/@zigoorankshow" rel="noopener" target="_blank">지구랭킹쑈 유튜브 채널 바로가기</a>
     <p>이 페이지의 일부 링크는 쿠팡 파트너스 활동의 일환으로,<br>이에 따른 일정액의 수수료를 제공받습니다.</p>
     <p>문의는 유튜브 채널 댓글로 남겨 주세요.</p>
-    <p>최종 업데이트 2026-12-12</p>
+    <p>최종 업데이트 2026-12-13</p>
   </footer>
 </main>
 <script src="links.js" defer></script>
