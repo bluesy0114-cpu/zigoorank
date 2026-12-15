@@ -19,6 +19,20 @@
       "featured": true
     },
     {
+      "key": "laundry-wire-line",
+      "group": "today",
+      "group_title": "오늘 영상 속 상품",
+      "section": "laundry",
+      "ep": "EP08",
+      "name": "무타공 스텐레스 빨랫줄 (스텔스 신축식)",
+      "spec": "스테인리스 · 무타공 · 길이조절 · 스텔스 신축식",
+      "why": "벽에 붙이고 줄만 뽑으면 좁은 베란다가 넓어져요",
+      "partner_url": "https://link.coupang.com/a/jvcSXVBCxg",
+      "today": true,
+      "visible": true,
+      "featured": true
+    },
+    {
       "key": "winter-windstrip",
       "group": "today",
       "group_title": "오늘 영상 속 상품",
