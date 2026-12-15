@@ -6,19 +6,20 @@
  */
 window.JIGU_PARTNER_LINKS = {
   /* 오늘 영상 속 상품 */
+  "winter-pad": "https://link.coupang.com/a/jrqVCfLrUW",
+  "winter-rug": "https://link.coupang.com/a/ju4xhgQ2fc",
+  "winter-carbon-mat": "https://link.coupang.com/a/jpyslIum6K",
+  /* 지난 영상 속 상품 */
   "kitchen-sink-cover": "https://link.coupang.com/a/jvcQTcCXiS",
   "laundry-wire-line": "https://link.coupang.com/a/jvcSXVBCxg",
   "winter-windstrip": "https://link.coupang.com/a/juVIptEGaG",
-  "winter-rug": "https://link.coupang.com/a/ju4xhgQ2fc",
   "winter-neckwarmer": "https://link.coupang.com/a/juVQNj9h2i",
-  /* 추천 3 */
-  "winter-carbon-mat": "https://link.coupang.com/a/jpyslIum6K",
+  /* 추천 2 */
   "winter-humidifier": "https://link.coupang.com/a/jpyzB4wd64",
   "kitchen-mop": "https://link.coupang.com/a/jpyCylUQmW",
-  /* 5만 원 이하 생활 꿀템 7 */
+  /* 5만 원 이하 생활 꿀템 6 */
   "winter-window-1": "https://link.coupang.com/a/jrqKb7B4EK",
   "winter-window-2": "https://link.coupang.com/a/jrqQ5Qg6z6",
-  "winter-pad": "https://link.coupang.com/a/jrqVCfLrUW",
   "kitchen-kettle": "https://link.coupang.com/a/jrq86va2vc",
   "kitchen-foil": "https://link.coupang.com/a/jrrmKMvK4O",
   "winter-warmer-1": "https://link.coupang.com/a/jrq1CmmoJU",
