@@ -5,7 +5,7 @@
  * 이 파일은 work/zigoorank_site/build.py 가 만듭니다(직접 고쳐도 되지만 다음 빌드에서 덮어써집니다).
  */
 window.JIGU_PARTNER_LINKS = {
-  /* 이번 겨울 3 */
+  /* 오늘 영상 속 상품 */
   "winter-windstrip": "https://link.coupang.com/a/juVIptEGaG",
   "winter-rug": "https://link.coupang.com/a/ju4xhgQ2fc",
   "winter-neckwarmer": "https://link.coupang.com/a/juVQNj9h2i",
@@ -23,6 +23,7 @@ window.JIGU_PARTNER_LINKS = {
   "winter-earmuffs": "https://link.coupang.com/a/jrrhHLZrCC"
 };
 
+
 (function () {
   var map = window.JIGU_PARTNER_LINKS || {};
   var links = document.querySelectorAll("a[data-link-id]");
@@ -31,5 +32,16 @@ window.JIGU_PARTNER_LINKS = {
     var url = map[a.getAttribute("data-link-id")];
     if (!url) continue;
     a.setAttribute("href", url);
+  }
+  // GA4 붙이기 전 확인용: 상품 클릭을 data-ep 와 함께 기록만 해 둔다(전송 없음).
+  window.JIGU_LAST_CLICK = null;
+  for (var j = 0; j < links.length; j++) {
+    links[j].addEventListener("click", function () {
+      window.JIGU_LAST_CLICK = {
+        event: "coupang_click",
+        link_id: this.getAttribute("data-link-id"),
+        ep: this.getAttribute("data-ep") || ""
+      };
+    });
   }
 })();

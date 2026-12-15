@@ -3,267 +3,192 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>지구랭킹쑈 오늘의 꿀템 모음</title>
-<meta name="description" content="지구랭킹쑈 영상에서 소개한 이번 겨울 3종과 겨울 방한 꿀템, 5만 원 이하 생활 꿀템을 한곳에 모았습니다.">
-<meta name="theme-color" content="#10263d">
-<meta property="og:title" content="지구랭킹쑈 오늘의 꿀템 모음">
-<meta property="og:description" content="영상에서 소개한 제품을 여기서 바로 찾아보세요.">
+<title>지구랭킹쑈 오늘 영상 속 상품</title>
+<meta name="description" content="지구랭킹쑈 영상에서 소개한 오늘의 상품 3종을 가장 먼저 보여 드립니다. 가격과 배송 조건은 쿠팡에서 확인하세요.">
+<meta name="theme-color" content="#FFF4CC">
+<meta property="og:title" content="지구랭킹쑈 오늘 영상 속 상품">
+<meta property="og:description" content="오늘 소개한 상품 3종을 바로 확인하세요.">
 <meta property="og:type" content="website">
 <style>
 :root{
-  --ink:#14181c; --ink2:#3c434b; --line:#c7cfd8;
-  --accent:#b83300; --accent-dark:#8f2700; --navy:#10263d;
-  --paper:#ffffff; --soft:#f4f6f8; --warn:#fff8e1; --warn-line:#e0b500;
+  --ink:#111; --ink2:#333; --line:#d5dbe2;
+  --navy:#0A3D91; --notice:#FFF4CC; --paper:#fff; --soft:#f2f4f7;
 }
 *{box-sizing:border-box}
-html{font-size:21px; -webkit-text-size-adjust:100%}
+html{-webkit-text-size-adjust:100%}
 .sr-only{position:absolute; width:1px; height:1px; padding:0; margin:-1px; overflow:hidden;
   clip:rect(0,0,0,0); white-space:nowrap; border:0}
 body{
   margin:0; background:var(--soft); color:var(--ink);
-  font-family:-apple-system,BlinkMacSystemFont,"Apple SD Gothic Neo","Malgun Gothic","Noto Sans KR","Helvetica Neue",Arial,sans-serif;
-  font-size:1rem; line-height:1.6; letter-spacing:-.01em;
+  font-family:-apple-system,BlinkMacSystemFont,"Apple SD Gothic Neo","Malgun Gothic","Noto Sans KR",sans-serif;
+  font-size:20px; line-height:1.6; letter-spacing:-.01em;
   word-break:keep-all; overflow-wrap:anywhere;
 }
-.wrap{max-width:560px; margin:0 auto; padding:0 16px 48px}
-.hero{background:var(--navy); color:#fff; padding:28px 16px 30px; text-align:center}
-.hero .brand{
-  display:inline-block; margin:0 0 10px; padding:6px 16px;
-  border:2px solid rgba(255,255,255,.55); border-radius:999px;
-  font-size:.82rem; font-weight:700; letter-spacing:.06em;
-}
-.hero h1{margin:0; font-size:2rem; line-height:1.28; font-weight:800; letter-spacing:-.02em}
-.hero p{margin:14px 0 0; font-size:1rem; line-height:1.5; color:#dbe6f2}
+/* 최상단 제휴 고지 — 18px · #FFF4CC */
 .notice{
-  margin:18px 0 0; padding:18px 18px 16px; background:var(--warn);
-  border:2px solid var(--warn-line); border-radius:16px;
+  margin:0; padding:10px 16px; background:var(--notice); color:#222;
+  font-size:18px; line-height:1.5; font-weight:700; text-align:center;
 }
-.notice h2{margin:0 0 8px; font-size:.95rem; font-weight:800; color:#5c4600}
-.notice p{margin:0; font-size:.95rem; line-height:1.62; color:#3d3000}
-.notice .small{margin-top:10px; font-size:.85rem; line-height:1.55; color:#5c4600}
-.jump{display:flex; flex-wrap:wrap; gap:10px; margin:20px 0 4px}
-.jump a{
-  flex:1 1 46%; display:flex; align-items:center; justify-content:center; gap:6px;
-  min-height:60px; padding:10px 8px; background:#fff; color:var(--ink);
-  border:2px solid var(--line); border-radius:14px; text-decoration:none;
-  font-size:.9rem; font-weight:700; text-align:center;
-}
-.jump a:last-child:nth-child(odd){flex-basis:100%}
-section.block{margin-top:34px}
-.block-head{display:flex; align-items:center; gap:10px; margin:0 0 4px}
-.block-head .emoji{font-size:1.5rem; line-height:1}
-.block-head h2{margin:0; font-size:1.28rem; font-weight:800; letter-spacing:-.02em}
-.block .lead{margin:0 0 16px; font-size:.9rem; color:var(--ink2)}
+.wrap{max-width:560px; margin:0 auto; padding:0 16px 40px}
+.head{padding:10px 0 6px}
+.head .brand{margin:0; font-size:15px; font-weight:800; color:var(--navy); letter-spacing:.04em}
+.head h1{margin:2px 0 0; font-size:26px; line-height:1.25; font-weight:900; letter-spacing:-.03em}
 .card{
-  position:relative; background:#fff; border:2px solid var(--line); border-radius:18px;
-  padding:18px 18px 18px; margin:0 0 14px;
+  background:var(--paper); border:2px solid var(--line); border-radius:14px;
+  padding:16px 16px 14px; margin:0 0 24px;
 }
-.card .top{display:flex; align-items:flex-start; gap:12px}
-.rank{
-  flex:0 0 auto; width:46px; height:46px; border-radius:50%;
-  background:var(--navy); color:#fff; display:flex; align-items:center; justify-content:center;
-  font-size:1.2rem; font-weight:800;
-}
-.card h3{margin:0; font-size:1.18rem; line-height:1.35; font-weight:800; letter-spacing:-.02em; padding-top:.5rem}
-.card .why{margin:12px 0 16px; font-size:.95rem; line-height:1.55; color:var(--ink2)}
-.card.pick{border-color:var(--accent); box-shadow:0 4px 0 rgba(184,51,0,.12)}
-.card.value{border-color:var(--navy); box-shadow:0 4px 0 rgba(16,38,61,.10)}
-.card.pick h3, .card.value h3{display:block; padding-top:0; margin:0}
-.picktag{margin:0 0 10px}
-.picktag .pill{display:inline-block}
+.card.today{border-color:var(--navy)}
+.tags{display:flex; flex-wrap:wrap; gap:6px; margin:0 0 8px}
 .pill{
-  display:inline-block; padding:4px 10px; border-radius:999px; background:var(--accent); color:#fff;
-  font-size:.7rem; font-weight:800; letter-spacing:.02em; line-height:1.2;
+  display:inline-block; padding:3px 10px; border-radius:999px;
+  background:var(--navy); color:#fff; font-size:16px; font-weight:800; line-height:1.3;
 }
-.pill.navy{background:var(--navy)}
-.pill.slot{background:#fff; color:var(--ink); border:2px solid var(--ink); font-size:.78rem; margin-right:4px}
-.pill.ep{background:var(--accent-dark); margin-left:4px}
-.card.pick .spec, .card.value .spec{margin:10px 0 0; font-size:.86rem; line-height:1.55; color:#4a5158}
-.after-lead{margin:-10px 0 16px; font-size:.84rem; line-height:1.55; color:var(--ink2)}
-.after-lead a{color:var(--accent-dark); font-weight:700; text-underline-offset:2px}
-.cta-row{display:flex; flex-wrap:wrap; gap:10px}
+.pill.ghost{background:#fff; color:var(--navy); border:2px solid var(--navy)}
+.pill.slot{background:#fff; color:var(--ink); border:2px solid var(--ink)}
+.card h2{margin:0; font-size:24px; line-height:1.35; font-weight:900; letter-spacing:-.02em}
+.card .spec{margin:8px 0 0; font-size:20px; line-height:1.6; color:var(--ink2)}
+.card .why{margin:4px 0 0; font-size:20px; line-height:1.6; color:var(--ink2)}
 .cta{
-  flex:1 1 100%; display:flex; align-items:center; justify-content:center; gap:8px;
-  min-height:66px; padding:12px 16px; background:var(--accent); color:#fff;
-  border-radius:14px; text-decoration:none; font-size:1.02rem; font-weight:800;
-  letter-spacing:-.01em; box-shadow:0 2px 0 var(--accent-dark);
+  display:flex; align-items:center; justify-content:center; width:100%; height:60px;
+  margin:14px 0 0; padding:0 12px; background:var(--navy); color:#fff;
+  border-radius:10px; text-decoration:none; font-size:22px; font-weight:900;
+  letter-spacing:-.02em; text-align:center;
 }
-.card.value .cta{background:var(--navy); box-shadow:0 2px 0 #061423}
-.cta:active{transform:translateY(1px); box-shadow:none}
-.cta .arrow{font-size:1.3rem; line-height:1; opacity:.9}
-.cta-row.split .cta{flex:1 1 calc(50% - 5px); font-size:.94rem; min-height:64px; padding:10px 6px; white-space:nowrap; letter-spacing:-.04em}
-.cta-row.split .cta .arrow{display:none}
-.tip{
-  margin:14px 0 0; padding:14px 16px; background:#eef4ff; border-left:6px solid #2f6fd0;
-  border-radius:10px; font-size:.86rem; line-height:1.6; color:#1c3a63;
+.cta:active{opacity:.92}
+.fine{margin:10px 0 0; font-size:16px; line-height:1.5; color:#555; text-align:center}
+details.prev{margin:4px 0 0}
+details.prev summary{
+  display:flex; align-items:center; justify-content:center; min-height:60px;
+  padding:12px 16px; background:#fff; border:2px solid var(--line); border-radius:14px;
+  font-size:20px; font-weight:800; color:var(--navy); cursor:pointer; list-style:none;
 }
-footer{margin-top:40px; padding:24px 18px 8px; background:#fff; border-top:2px solid var(--line); border-radius:18px 18px 0 0}
-footer a.channel{
-  display:flex; align-items:center; justify-content:center; min-height:64px;
-  border:2px solid var(--navy); border-radius:14px; color:var(--navy);
-  text-decoration:none; font-size:.98rem; font-weight:800; text-align:center;
-}
-footer p{margin:14px 0 0; font-size:.8rem; line-height:1.6; color:#5b636b; text-align:center}
-@media (max-width:400px){
-  html{font-size:20px}
-  .hero h1{font-size:1.85rem}
-  .card h3{font-size:1.12rem}
-}
+details.prev summary::-webkit-details-marker{display:none}
+details.prev summary::after{content:"▾"; margin-left:8px; font-size:18px}
+details.prev[open] summary::after{content:"▴"}
+details.prev[open] summary{margin:0 0 24px}
+.prev-group{margin:28px 0 0}
+.prev-group .gh{display:flex; align-items:center; gap:8px; margin:0 0 10px}
+.prev-group .gh .emoji{font-size:22px; line-height:1}
+.prev-group .gh h3{margin:0; font-size:22px; font-weight:900; letter-spacing:-.02em}
+footer{margin-top:32px; padding:20px 16px 8px; background:#fff; border-top:2px solid var(--line);
+  border-radius:14px 14px 0 0}
+footer p{margin:8px 0 0; font-size:16px; line-height:1.6; color:#555; text-align:center}
 </style>
 </head>
 <body>
-<header class="hero">
-  <p class="brand">지구랭킹쑈</p>
-  <h1>오늘의 꿀템 모음</h1>
-  <p>영상에서 소개한 제품을<br>여기서 바로 찾아보세요</p>
-</header>
+<p class="notice">이 페이지는 쿠팡 파트너스 활동의 일환으로 일정액의 수수료를 제공받습니다</p>
 <main class="wrap">
-  <section class="notice" aria-labelledby="notice-title">
-    <h2 id="notice-title">꼭 읽어 주세요</h2>
-    <p>이 페이지의 일부 링크는 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.</p>
-    <p class="small">영상에서 말한 번호(예: 프로필 ③번)와 아래 카드의 둥근 번호가 같습니다. EP 표시는 그 제품을 소개한 영상 편입니다. 제품 가격과 재고는 쿠팡에서 실시간으로 달라질 수 있습니다. 구매와 결제는 쿠팡에서 직접 하시면 됩니다.</p>
-  </section>
-  <nav class="jump" aria-label="목차"><a href="#winternew"><span aria-hidden="true">❄️</span>겨울 3</a><a href="#pick"><span aria-hidden="true">🎯</span>추천 3</a><a href="#value"><span aria-hidden="true">🏷️</span>5만 원 이하 7</a></nav>
-  <div class="blocks">
-  <section class="block" id="winternew">
-  <div class="block-head"><span class="emoji" aria-hidden="true">❄️</span><h2>이번 겨울 3</h2></div>
-  <p class="lead">이번 겨울 영상에서 소개한 3종 — 창문 방풍 문풍지 · 극세사 거실 러그 · 기모 넥워머</p>
-  <article class="card pick" id="winternew-winter-windstrip">
-  <p class="picktag"><span class="pill ">겨울</span> <span class="pill ep">EP01</span></p>
-  <h3>탐사 홈 5중날 투명 문풍지 6M, 2개</h3>
+  <div class="head">
+    <p class="brand">지구랭킹쑈</p>
+    <h1>오늘 영상 속 상품</h1>
+  </div>
+  <section id="today" aria-label="오늘의 3종">
+  <article class="card today" id="today-winter-windstrip" data-ep="EP01">
+  <p class="tags"><span class="pill">EP01</span><span class="pill ghost">영상 속 상품</span></p>
+  <h2>탐사 홈 5중날 투명 문풍지 6M, 2개</h2>
   <p class="spec">투명 · 5중날 접착식 · 6M 2개입</p>
   <p class="why">창문 틈에 붙이면 찬바람이 줄어요</p>
-  <div class="cta-row">
-    <a class="cta" href="https://link.coupang.com/a/juVIptEGaG" data-link-id="winter-windstrip" rel="sponsored nofollow noopener" target="_blank" aria-label="탐사 홈 5중날 투명 문풍지 6M, 2개 쿠팡에서 보기">쿠팡에서 보기<span class="arrow" aria-hidden="true">›</span></a>
-  </div>
+  <a class="cta" href="https://link.coupang.com/a/juVIptEGaG" data-link-id="winter-windstrip" data-ep="EP01" rel="sponsored noopener">쿠팡에서 가격 확인하기</a>
 </article>
-  <article class="card pick" id="winternew-winter-rug">
-  <p class="picktag"><span class="pill ">겨울</span> <span class="pill ep">EP03</span></p>
-  <h3>모두의러그 데일리 극세사 단모 거실 러그</h3>
+<article class="card today" id="today-winter-rug" data-ep="EP03">
+  <p class="tags"><span class="pill">EP03</span><span class="pill ghost">영상 속 상품</span></p>
+  <h2>모두의러그 데일리 극세사 단모 거실 러그</h2>
   <p class="spec">극세사 단모 · 논슬립 · 국산 · 세탁기 가능</p>
   <p class="why">소파 앞에 깔면 발끝이 덜 시려요</p>
-  <div class="cta-row">
-    <a class="cta" href="https://link.coupang.com/a/ju4xhgQ2fc" data-link-id="winter-rug" rel="sponsored nofollow noopener" target="_blank" aria-label="모두의러그 데일리 극세사 단모 거실 러그 쿠팡에서 보기">쿠팡에서 보기<span class="arrow" aria-hidden="true">›</span></a>
-  </div>
+  <a class="cta" href="https://link.coupang.com/a/ju4xhgQ2fc" data-link-id="winter-rug" data-ep="EP03" rel="sponsored noopener">쿠팡에서 가격 확인하기</a>
 </article>
-  <article class="card pick" id="winternew-winter-neckwarmer">
-  <p class="picktag"><span class="pill ">겨울</span> <span class="pill ep">EP06</span></p>
-  <h3>몬타라 두꺼운 기모 넥워머</h3>
+<article class="card today" id="today-winter-neckwarmer" data-ep="EP06">
+  <p class="tags"><span class="pill">EP06</span><span class="pill ghost">영상 속 상품</span></p>
+  <h2>몬타라 두꺼운 기모 넥워머</h2>
   <p class="spec">FREE · 남녀공용 · 기모 안감</p>
   <p class="why">목에 끼우면 끝, 목도리처럼 풀리지 않아요</p>
-  <div class="cta-row">
-    <a class="cta" href="https://link.coupang.com/a/juVQNj9h2i" data-link-id="winter-neckwarmer" rel="sponsored nofollow noopener" target="_blank" aria-label="몬타라 두꺼운 기모 넥워머 쿠팡에서 보기">쿠팡에서 보기<span class="arrow" aria-hidden="true">›</span></a>
-  </div>
+  <a class="cta" href="https://link.coupang.com/a/juVQNj9h2i" data-link-id="winter-neckwarmer" data-ep="EP06" rel="sponsored noopener">쿠팡에서 가격 확인하기</a>
 </article>
-  <p class="tip">가격과 재고는 쿠팡에서 실시간으로 바뀝니다. 버튼을 누르면 쿠팡 상품 페이지에서 오늘 가격을 바로 확인할 수 있어요.</p>
-</section>
-  <section class="block" id="pick">
-  <div class="block-head"><span class="emoji" aria-hidden="true">🎯</span><h2>추천 3</h2></div>
-  <p class="lead">영상 1·2위 제품과 주방 1위를 바로 볼 수 있게 모았어요</p>
-  <article class="card pick" id="pick-winter-carbon-mat">
-  <p class="picktag"><span class="pill slot">①</span> <span class="pill ">추천</span></p>
-  <h3>HanilMedical 탄소열선 고급 전기요</h3>
+  </section>
+  <p class="fine">반품·배송은 쿠팡 상품 페이지 안내를 확인하세요</p>
+  <details class="prev">
+    <summary>이전 추천 상품 10개 더 보기</summary>
+  <div class="prev-group" id="pick">
+  <div class="gh"><span class="emoji" aria-hidden="true">🎯</span><h3>추천 3</h3></div>
+  <article class="card prev-card" id="prev-winter-carbon-mat">
+  <p class="tags"><span class="pill slot">①</span></p>
+  <h2>HanilMedical 탄소열선 고급 전기요</h2>
   <p class="spec">영상 1위 · HL-D205(25) · 북극곰 M(100×180cm)</p>
   <p class="why">전자파 걱정을 줄이고 밤새 포근하게</p>
-  <div class="cta-row">
-    <a class="cta" href="https://link.coupang.com/a/jpyslIum6K" data-link-id="winter-carbon-mat" rel="sponsored nofollow noopener" target="_blank" aria-label="HanilMedical 탄소열선 고급 전기요 쿠팡에서 보기">쿠팡에서 보기<span class="arrow" aria-hidden="true">›</span></a>
-  </div>
+  <a class="cta" href="https://link.coupang.com/a/jpyslIum6K" data-link-id="winter-carbon-mat" rel="sponsored noopener">쿠팡에서 가격 확인하기</a>
 </article>
-  <article class="card pick" id="pick-winter-humidifier">
-  <p class="picktag"><span class="pill slot">⑤</span> <span class="pill ">추천</span></p>
-  <h3>신일 가열식 가습기</h3>
+  <article class="card prev-card" id="prev-winter-humidifier">
+  <p class="tags"><span class="pill slot">⑤</span></p>
+  <h2>신일 가열식 가습기</h2>
   <p class="spec">영상 2위 · 백색</p>
   <p class="why">따뜻한 김이 나와 목이 칼칼하지 않아요</p>
-  <div class="cta-row">
-    <a class="cta" href="https://link.coupang.com/a/jpyzB4wd64" data-link-id="winter-humidifier" rel="sponsored nofollow noopener" target="_blank" aria-label="신일 가열식 가습기 쿠팡에서 보기">쿠팡에서 보기<span class="arrow" aria-hidden="true">›</span></a>
-  </div>
+  <a class="cta" href="https://link.coupang.com/a/jpyzB4wd64" data-link-id="winter-humidifier" rel="sponsored noopener">쿠팡에서 가격 확인하기</a>
 </article>
-  <article class="card pick" id="pick-kitchen-mop">
-  <p class="picktag"><span class="pill slot">⑦</span> <span class="pill ">추천</span></p>
-  <h3>대웅 듀얼 무선 물걸레청소기</h3>
+  <article class="card prev-card" id="prev-kitchen-mop">
+  <p class="tags"><span class="pill slot">⑦</span></p>
+  <h2>대웅 듀얼 무선 물걸레청소기</h2>
   <p class="spec">주방 1위 · CZ-WM031L · 화이트 · 극세사패드 4장 포함</p>
   <p class="why">허리 숙이지 않고 서서 청소</p>
-  <div class="cta-row">
-    <a class="cta" href="https://link.coupang.com/a/jpyCylUQmW" data-link-id="kitchen-mop" rel="sponsored nofollow noopener" target="_blank" aria-label="대웅 듀얼 무선 물걸레청소기 쿠팡에서 보기">쿠팡에서 보기<span class="arrow" aria-hidden="true">›</span></a>
-  </div>
+  <a class="cta" href="https://link.coupang.com/a/jpyCylUQmW" data-link-id="kitchen-mop" rel="sponsored noopener">쿠팡에서 가격 확인하기</a>
 </article>
-  <p class="tip">가격과 재고는 쿠팡에서 실시간으로 바뀝니다. 버튼을 누르면 쿠팡 상품 페이지에서 오늘 가격을 바로 확인할 수 있어요.</p>
-</section>
-  <section class="block" id="value">
-  <div class="block-head"><span class="emoji" aria-hidden="true">🏷️</span><h2>5만 원 이하 생활 꿀템 7</h2></div>
-  <p class="lead">영상에서 소개한 7종, 5만 원 이하 생활 꿀템이에요. ② 문풍지는 EP6(외풍), ③ 뽁뽁이는 EP5(결로) 편에서 소개했어요</p>
-  <article class="card value" id="value-winter-window-1">
-  <p class="picktag"><span class="pill slot">②</span> <span class="pill navy">5만 원 이하</span> <span class="pill ep">EP6 · 외풍</span></p>
-  <h3>Perfectforyou 올라운드 창문 샷시 틈막이 문풍지</h3>
+</div>
+<div class="prev-group" id="value">
+  <div class="gh"><span class="emoji" aria-hidden="true">🏷️</span><h3>5만 원 이하 생활 꿀템 7</h3></div>
+  <article class="card prev-card" id="prev-winter-window-1" data-ep="EP6 · 외풍">
+  <p class="tags"><span class="pill slot">②</span><span class="pill ghost">EP6 · 외풍</span></p>
+  <h2>Perfectforyou 올라운드 창문 샷시 틈막이 문풍지</h2>
   <p class="spec">3m · 1개 · 창문 샷시 틈막이</p>
   <p class="why">창문 틈부터 막아요</p>
-  <div class="cta-row">
-    <a class="cta" href="https://link.coupang.com/a/jrqKb7B4EK" data-link-id="winter-window-1" rel="sponsored nofollow noopener" target="_blank" aria-label="Perfectforyou 올라운드 창문 샷시 틈막이 문풍지 쿠팡에서 보기">쿠팡에서 보기<span class="arrow" aria-hidden="true">›</span></a>
-  </div>
+  <a class="cta" href="https://link.coupang.com/a/jrqKb7B4EK" data-link-id="winter-window-1" data-ep="EP6 · 외풍" rel="sponsored noopener">쿠팡에서 가격 확인하기</a>
 </article>
-  <article class="card value" id="value-winter-window-2">
-  <p class="picktag"><span class="pill slot">③</span> <span class="pill navy">5만 원 이하</span> <span class="pill ep">EP5 · 결로</span></p>
-  <h3>코멧 국내생산 뽁뽁이 에어캡</h3>
+  <article class="card prev-card" id="prev-winter-window-2" data-ep="EP5 · 결로">
+  <p class="tags"><span class="pill slot">③</span><span class="pill ghost">EP5 · 결로</span></p>
+  <h2>코멧 국내생산 뽁뽁이 에어캡</h2>
   <p class="spec">50cm × 50m · 국내생산</p>
   <p class="why">창 전체를 한 번에 막아요</p>
-  <div class="cta-row">
-    <a class="cta" href="https://link.coupang.com/a/jrqQ5Qg6z6" data-link-id="winter-window-2" rel="sponsored nofollow noopener" target="_blank" aria-label="코멧 국내생산 뽁뽁이 에어캡 쿠팡에서 보기">쿠팡에서 보기<span class="arrow" aria-hidden="true">›</span></a>
-  </div>
+  <a class="cta" href="https://link.coupang.com/a/jrqQ5Qg6z6" data-link-id="winter-window-2" data-ep="EP5 · 결로" rel="sponsored noopener">쿠팡에서 가격 확인하기</a>
 </article>
-  <article class="card value" id="value-winter-pad">
-  <p class="picktag"><span class="pill slot">④</span> <span class="pill navy">5만 원 이하</span></p>
-  <h3>Hanil 온열 찜질기 HP-3560B</h3>
+  <article class="card prev-card" id="prev-winter-pad">
+  <p class="tags"><span class="pill slot">④</span></p>
+  <h2>Hanil 온열 찜질기 HP-3560B</h2>
   <p class="spec">레귤러 60×35cm · 온열식</p>
   <p class="why">전원만 꽂으면 1분 만에 따뜻해져요</p>
-  <div class="cta-row">
-    <a class="cta" href="https://link.coupang.com/a/jrqVCfLrUW" data-link-id="winter-pad" rel="sponsored nofollow noopener" target="_blank" aria-label="Hanil 온열 찜질기 HP-3560B 쿠팡에서 보기">쿠팡에서 보기<span class="arrow" aria-hidden="true">›</span></a>
-  </div>
+  <a class="cta" href="https://link.coupang.com/a/jrqVCfLrUW" data-link-id="winter-pad" rel="sponsored noopener">쿠팡에서 가격 확인하기</a>
 </article>
-  <article class="card value" id="value-kitchen-kettle">
-  <p class="picktag"><span class="pill slot">⑩</span> <span class="pill navy">5만 원 이하</span></p>
-  <h3>키친플라워 스테인리스 전기주전자 1.8L</h3>
+  <article class="card prev-card" id="prev-kitchen-kettle">
+  <p class="tags"><span class="pill slot">⑩</span></p>
+  <h2>키친플라워 스테인리스 전기주전자 1.8L</h2>
   <p class="spec">1.8L · 스테인리스 304 · KEK-TP1801S</p>
   <p class="why">물이 빨리 끓어 아침 준비가 짧아져요</p>
-  <div class="cta-row">
-    <a class="cta" href="https://link.coupang.com/a/jrq86va2vc" data-link-id="kitchen-kettle" rel="sponsored nofollow noopener" target="_blank" aria-label="키친플라워 스테인리스 전기주전자 1.8L 쿠팡에서 보기">쿠팡에서 보기<span class="arrow" aria-hidden="true">›</span></a>
-  </div>
+  <a class="cta" href="https://link.coupang.com/a/jrq86va2vc" data-link-id="kitchen-kettle" rel="sponsored noopener">쿠팡에서 가격 확인하기</a>
 </article>
-  <article class="card value" id="value-kitchen-foil">
-  <p class="picktag"><span class="pill slot">⑨</span> <span class="pill navy">5만 원 이하</span></p>
-  <h3>코멧 키친 잘라쓰는 종이호일</h3>
+  <article class="card prev-card" id="prev-kitchen-foil">
+  <p class="tags"><span class="pill slot">⑨</span></p>
+  <h2>코멧 키친 잘라쓰는 종이호일</h2>
   <p class="spec">잘라쓰는 · 코멧 키친</p>
   <p class="why">굽고 나서 바스켓 안 닦을 일이 없어요</p>
-  <div class="cta-row">
-    <a class="cta" href="https://link.coupang.com/a/jrrmKMvK4O" data-link-id="kitchen-foil" rel="sponsored nofollow noopener" target="_blank" aria-label="코멧 키친 잘라쓰는 종이호일 쿠팡에서 보기">쿠팡에서 보기<span class="arrow" aria-hidden="true">›</span></a>
-  </div>
+  <a class="cta" href="https://link.coupang.com/a/jrrmKMvK4O" data-link-id="kitchen-foil" rel="sponsored noopener">쿠팡에서 가격 확인하기</a>
 </article>
-  <article class="card value" id="value-winter-warmer-1">
-  <p class="picktag"><span class="pill slot">⑧</span> <span class="pill navy">5만 원 이하</span></p>
-  <h3>누아트 충전식 휴대용 손난로</h3>
+  <article class="card prev-card" id="prev-winter-warmer-1">
+  <p class="tags"><span class="pill slot">⑧</span></p>
+  <h2>누아트 충전식 휴대용 손난로</h2>
   <p class="spec">6000mAh · 양면발열 · 충전식</p>
   <p class="why">새벽 산책, 마트 갈 때 주머니에 쏙</p>
-  <div class="cta-row">
-    <a class="cta" href="https://link.coupang.com/a/jrq1CmmoJU" data-link-id="winter-warmer-1" rel="sponsored nofollow noopener" target="_blank" aria-label="누아트 충전식 휴대용 손난로 쿠팡에서 보기">쿠팡에서 보기<span class="arrow" aria-hidden="true">›</span></a>
-  </div>
+  <a class="cta" href="https://link.coupang.com/a/jrq1CmmoJU" data-link-id="winter-warmer-1" rel="sponsored noopener">쿠팡에서 가격 확인하기</a>
 </article>
-  <article class="card value" id="value-winter-earmuffs">
-  <p class="picktag"><span class="pill slot">⑥</span> <span class="pill navy">5만 원 이하</span></p>
-  <h3>네파 Safety 듀오 방한 귀마개</h3>
+  <article class="card prev-card" id="prev-winter-earmuffs">
+  <p class="tags"><span class="pill slot">⑥</span></p>
+  <h2>네파 Safety 듀오 방한 귀마개</h2>
   <p class="spec">블랙 / 그레이 · 방한</p>
   <p class="why">귀가 시린 날 쓰기만 하면 돼요</p>
-  <div class="cta-row">
-    <a class="cta" href="https://link.coupang.com/a/jrrhHLZrCC" data-link-id="winter-earmuffs" rel="sponsored nofollow noopener" target="_blank" aria-label="네파 Safety 듀오 방한 귀마개 쿠팡에서 보기">쿠팡에서 보기<span class="arrow" aria-hidden="true">›</span></a>
-  </div>
+  <a class="cta" href="https://link.coupang.com/a/jrrhHLZrCC" data-link-id="winter-earmuffs" rel="sponsored noopener">쿠팡에서 가격 확인하기</a>
 </article>
-  <p class="tip">가격과 재고는 쿠팡에서 실시간으로 바뀝니다. 같은 상품도 고른 옵션·수량에 따라 가격이 달라지니 버튼을 눌러 오늘 가격을 확인해 주세요.</p>
-</section>
+</div>
   
-  </div>
+  </details>
   <footer>
-    <a class="channel" href="https://www.youtube.com/@zigoorankshow" rel="noopener" target="_blank">지구랭킹쑈 유튜브 채널 바로가기</a>
-    <p>이 페이지의 일부 링크는 쿠팡 파트너스 활동의 일환으로,<br>이에 따른 일정액의 수수료를 제공받습니다.</p>
-    <p>문의는 유튜브 채널 댓글로 남겨 주세요.</p>
-    <p>최종 업데이트 2026-12-15</p>
+    <p>이 페이지는 쿠팡 파트너스 활동의 일환으로,<br>일정액의 수수료를 제공받습니다.</p>
+    <p>문의는 유튜브 채널 댓글로 남겨 주세요 · 최종 업데이트 2026-12-15</p>
   </footer>
 </main>
 <script src="links.js" defer></script>
