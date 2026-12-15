@@ -1,8 +1,44 @@
 {
-  "updated": "2026-12-13",
+  "updated": "2026-12-15",
   "search_sections_visible": false,
   "note": "products = 페이지에 실제 상품 카드로 노출 중인 쿠팡 파트너스 상품(전부 visible·featured). items = SECTIONS 원본 데이터(화면에 안 나오는 검색 링크 포함, 다시 켜기용). partner_url 이 있으면 간편링크(link.coupang.com/a/...) 상품입니다.",
   "products": [
+    {
+      "key": "winter-windstrip",
+      "group": "winternew",
+      "group_title": "이번 겨울 3",
+      "section": "winter",
+      "name": "탐사 홈 5중날 투명 문풍지 6M, 2개",
+      "spec": "투명 · 5중날 접착식 · 6M 2개입",
+      "why": "창문 틈에 붙이면 찬바람이 줄어요",
+      "partner_url": "https://link.coupang.com/a/juVIptEGaG",
+      "visible": true,
+      "featured": true
+    },
+    {
+      "key": "winter-rug",
+      "group": "winternew",
+      "group_title": "이번 겨울 3",
+      "section": "winter",
+      "name": "모두의러그 인조 토끼털 장모 극세사 러그",
+      "spec": "인조 토끼털 장모 · 극세사 · 색상 선택",
+      "why": "소파 앞에 깔면 발끝이 덜 시려요",
+      "partner_url": "https://link.coupang.com/a/juVL6zd7m0",
+      "visible": true,
+      "featured": true
+    },
+    {
+      "key": "winter-neckwarmer",
+      "group": "winternew",
+      "group_title": "이번 겨울 3",
+      "section": "winter",
+      "name": "몬타라 두꺼운 기모 넥워머",
+      "spec": "FREE · 남녀공용 · 기모 안감",
+      "why": "목에 끼우면 끝, 목도리처럼 풀리지 않아요",
+      "partner_url": "https://link.coupang.com/a/juVQNj9h2i",
+      "visible": true,
+      "featured": true
+    },
     {
       "key": "winter-carbon-mat",
       "group": "pick",

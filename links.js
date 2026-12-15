@@ -5,6 +5,10 @@
  * 이 파일은 work/zigoorank_site/build.py 가 만듭니다(직접 고쳐도 되지만 다음 빌드에서 덮어써집니다).
  */
 window.JIGU_PARTNER_LINKS = {
+  /* 이번 겨울 3 */
+  "winter-windstrip": "https://link.coupang.com/a/juVIptEGaG",
+  "winter-rug": "https://link.coupang.com/a/juVL6zd7m0",
+  "winter-neckwarmer": "https://link.coupang.com/a/juVQNj9h2i",
   /* 추천 3 */
   "winter-carbon-mat": "https://link.coupang.com/a/jpyslIum6K",
   "winter-humidifier": "https://link.coupang.com/a/jpyzB4wd64",
