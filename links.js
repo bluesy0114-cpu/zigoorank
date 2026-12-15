@@ -6,6 +6,7 @@
  */
 window.JIGU_PARTNER_LINKS = {
   /* 오늘 영상 속 상품 */
+  "kitchen-sink-cover": "https://link.coupang.com/a/jvcQTcCXiS",
   "winter-windstrip": "https://link.coupang.com/a/juVIptEGaG",
   "winter-rug": "https://link.coupang.com/a/ju4xhgQ2fc",
   "winter-neckwarmer": "https://link.coupang.com/a/juVQNj9h2i",

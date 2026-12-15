@@ -1,9 +1,23 @@
 {
   "updated": "2026-12-15",
   "search_sections_visible": false,
-  "layout": "오늘의 3종 최상단 + 이전 추천 상품 10개 접힘(details)",
+  "layout": "오늘 영상 속 상품 5종 최상단 + 이전 추천 상품 10개 접힘(details)",
   "note": "products = 페이지에 실제 상품 카드로 노출 중인 쿠팡 파트너스 상품(today=True 3종이 최상단). items = SECTIONS 원본 데이터(화면에 안 나오는 검색 링크 포함, 다시 켜기용). partner_url 이 있으면 간편링크(link.coupang.com/a/...) 상품입니다.",
   "products": [
+    {
+      "key": "kitchen-sink-cover",
+      "group": "today",
+      "group_title": "오늘 영상 속 상품",
+      "section": "kitchen",
+      "ep": "EP07",
+      "name": "SMZ냄새제로 싱크대 팝업 덮개 소구경",
+      "spec": "포스코 SUS304 국내생산 · 내경 11.5cm · 별 4.7 후기 100건대",
+      "why": "딸칵 한 번에 열리고 닫혀 싱크대 냄새와 날파리를 막아요",
+      "partner_url": "https://link.coupang.com/a/jvcQTcCXiS",
+      "today": true,
+      "visible": true,
+      "featured": true
+    },
     {
       "key": "winter-windstrip",
       "group": "today",
