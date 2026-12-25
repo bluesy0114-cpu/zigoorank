@@ -1,9 +1,23 @@
 {
-  "updated": "2026-12-16",
+  "updated": "2026-12-25",
   "search_sections_visible": false,
-  "layout": "오늘 영상 속 상품 3종 최상단 + 이전 추천 상품 12개 접힘(details)",
-  "note": "products = 페이지에 실제 상품 카드로 노출 중인 쿠팡 파트너스 상품(today=True 3종이 최상단). items = SECTIONS 원본 데이터(화면에 안 나오는 검색 링크 포함, 다시 켜기용). partner_url 이 있으면 간편링크(link.coupang.com/a/...) 상품입니다.",
+  "layout": "대표 상품(몬타라 기모 넥워머) 최상단 + 오늘 영상 속 상품 3종 + 이전 추천 상품 11개 접힘(details)",
+  "note": "products = 페이지에 실제 상품 카드로 노출 중인 쿠팡 파트너스 상품(today=True 4종이 최상단). items = SECTIONS 원본 데이터(화면에 안 나오는 검색 링크 포함, 다시 켜기용). partner_url 이 있으면 간편링크(link.coupang.com/a/...) 상품입니다.",
   "products": [
+    {
+      "key": "winter-neckwarmer",
+      "group": "today",
+      "group_title": "오늘 영상 속 상품",
+      "section": "winter",
+      "ep": "EP06",
+      "name": "몬타라 두꺼운 기모 넥워머",
+      "spec": "FREE · 남녀공용 · 기모 안감",
+      "why": "목에 끼우면 끝, 목도리처럼 풀리지 않아요",
+      "partner_url": "https://link.coupang.com/a/juVQNj9h2i",
+      "today": true,
+      "visible": true,
+      "featured": true
+    },
     {
       "key": "winter-pad",
       "group": "today",
@@ -84,20 +98,6 @@
       "spec": "투명 · 5중날 접착식 · 6M 2개입",
       "why": "창문 틈에 붙이면 찬바람이 줄어요",
       "partner_url": "https://link.coupang.com/a/juVIptEGaG",
-      "today": false,
-      "visible": true,
-      "featured": true
-    },
-    {
-      "key": "winter-neckwarmer",
-      "group": "past",
-      "group_title": "지난 영상 속 상품",
-      "section": "winter",
-      "ep": "EP06",
-      "name": "몬타라 두꺼운 기모 넥워머",
-      "spec": "FREE · 남녀공용 · 기모 안감",
-      "why": "목에 끼우면 끝, 목도리처럼 풀리지 않아요",
-      "partner_url": "https://link.coupang.com/a/juVQNj9h2i",
       "today": false,
       "visible": true,
       "featured": true

@@ -6,6 +6,7 @@
  */
 window.JIGU_PARTNER_LINKS = {
   /* 오늘 영상 속 상품 */
+  "winter-neckwarmer": "https://link.coupang.com/a/juVQNj9h2i",
   "winter-pad": "https://link.coupang.com/a/jrqVCfLrUW",
   "winter-rug": "https://link.coupang.com/a/ju4xhgQ2fc",
   "winter-carbon-mat": "https://link.coupang.com/a/jpyslIum6K",
@@ -13,7 +14,6 @@ window.JIGU_PARTNER_LINKS = {
   "kitchen-sink-cover": "https://link.coupang.com/a/jvcQTcCXiS",
   "laundry-wire-line": "https://link.coupang.com/a/jvcSXVBCxg",
   "winter-windstrip": "https://link.coupang.com/a/juVIptEGaG",
-  "winter-neckwarmer": "https://link.coupang.com/a/juVQNj9h2i",
   /* 추천 2 */
   "winter-humidifier": "https://link.coupang.com/a/jpyzB4wd64",
   "kitchen-mop": "https://link.coupang.com/a/jpyCylUQmW",
