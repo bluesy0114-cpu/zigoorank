@@ -20,6 +20,12 @@ GitHub Pages로 0원에 서비스됩니다.
 | `links.js` | **쿠팡 파트너스 간편링크 교체용.** 여기 값만 바꾸면 모든 버튼이 바뀝니다 (생성기 `build.py` 가 만듭니다) |
 | `links.json` | 노출 상품(`products`, `today: true` 4종이 최상단)과 원본 데이터(`items`) |
 
+## 측정(GA4)
+
+- Google Analytics 4 · 계정 `OHAENG OBJECTS`(421682833) · 속성 `지구랭킹쑈 (zigoorank)`(571684723) · 웹 스트림 `zigoorank Web`(16633285839) · 측정 ID **`G-CW1WS9YGX5`** (2026-12-27 생성·연결)
+- `index.html` head 에 gtag.js 스니펫을 두고, `links.js` 가 `link.coupang.com` 링크 클릭 시 `coupang_click` 이벤트(`link_id`·`link_label`·`link_url`·`position`·`ep`, `transport_type: beacon`)를 보냅니다. 페이지 이동은 막지 않으며 기존 `window.JIGU_LAST_CLICK` 기록도 그대로 남습니다.
+- 측정 ID는 생성기 `work/zigoorank_site/build.py` 의 `GA4_ID` 값이 기준입니다.
+
 ## 오늘의 3종 교체 방법
 
 - 매일 쇼츠 3종이 바뀌면 `work/zigoorank_site/build.py` 의 `GROUPS` 에서 `id: "today"` 그룹의 상품을 바꾸고 `name`·`spec`·`why`·`url` 을 고친 뒤 `python3 build.py` → `dist/` 3개 파일을 이 저장소 루트로 올린다. `today: True` 가 아닌 카드는 모두 접힘 영역으로 간다.
