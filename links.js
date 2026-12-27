@@ -36,15 +36,41 @@ window.JIGU_PARTNER_LINKS = {
     if (!url) continue;
     a.setAttribute("href", url);
   }
-  // GA4 붙이기 전 확인용: 상품 클릭을 data-ep 와 함께 기록만 해 둔다(전송 없음).
+  // 상품(쿠팡 파트너스) 클릭 기록 + GA4 이벤트 전송.
+  // 페이지 이동은 막지 않는다. transport_type: beacon 이라 이동 중에도 전송된다.
   window.JIGU_LAST_CLICK = null;
   for (var j = 0; j < links.length; j++) {
     links[j].addEventListener("click", function () {
+      var href = this.getAttribute("href") || "";
+      var linkId = this.getAttribute("data-link-id") || "";
+      var ep = this.getAttribute("data-ep") || "";
       window.JIGU_LAST_CLICK = {
         event: "coupang_click",
-        link_id: this.getAttribute("data-link-id"),
-        ep: this.getAttribute("data-ep") || ""
+        link_id: linkId,
+        ep: ep,
+        link_url: href,
+        at: Date.now()
       };
+      if (href.indexOf("link.coupang.com") === -1) return;
+      var card = this.closest ? this.closest("article.card") : null;
+      var h2 = card ? card.querySelector("h2") : null;
+      var label = h2 ? h2.textContent.replace(/\s+/g, " ").trim() : this.textContent.trim();
+      var position = 0;
+      for (var k = 0; k < links.length; k++) {
+        if (links[k] === this) { position = k + 1; break; }
+      }
+      try {
+        if (typeof window.gtag === "function") {
+          window.gtag("event", "coupang_click", {
+            link_id: linkId,
+            link_label: label,
+            link_url: href,
+            position: position,
+            ep: ep,
+            transport_type: "beacon"
+          });
+        }
+      } catch (e) {}
     });
   }
 })();
